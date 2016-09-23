@@ -4,7 +4,7 @@
 ## Menu bar
 * HQM - all hqm binary operations and a submenu for last used quest books
 * JSON - all operations on my own json file
-* GSON - all operations on the new hqm json file for minecraft 1.10
+* GSON - all operations on the new hqm json file for minecraft 1.10 (not complete tested)
 * Report - some statistical reports
 * Help - configuration and copyright
 

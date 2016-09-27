@@ -5,6 +5,6 @@ hqm-offline is a minecraft quest book offline editor.
 + [[Main page|main-page]]
 + [[Quest page|quest-page]]
 + [[Configuration common|configuration#common]]
-+ [[Configuration NEI|configuration#nei]]
++ [[Configuration NEI|configuration#nei-integration]]
 
 ![base image](https://github.com/krakel/krakel.github.io/blob/master/hqm-offline/image/hqmOffline.jpg)

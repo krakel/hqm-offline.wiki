@@ -1,4 +1,4 @@
-# Quest Area
+# Quests
 
 ## Quest set
 ![quest sets](https://github.com/krakel/krakel.github.io/raw/master/hqm-offline/image/QuestSet.jpg)

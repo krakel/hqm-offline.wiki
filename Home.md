@@ -2,8 +2,8 @@
 hqm-offline is a minecraft quest book offline editor.
 
 ## Contents
-+ [[Main page|main-page]]
-+ [[Quest page|quest-page]]
++ [[Main|main]]
++ [[Quests|quests]]
 + [[Group Tiers|group-tiers]]
 + [[Reputation|reputation]]
 + [[Configuration common|configuration#common]]

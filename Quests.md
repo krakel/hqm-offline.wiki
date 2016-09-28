@@ -33,5 +33,18 @@ You can only select one of the first three option! These option continually be a
 ## Task
 ![tasks](https://github.com/krakel/krakel.github.io/raw/master/hqm-offline/image/Tasks.jpg)
 
+1. edit the quest name
+2. edit the quest description
+3. edit quest rewards
+4. edit quest choices
+5. edit quest reputations
+6. edit the selected task name
+7. edit the selected task description
+8. edit the selected task requirements
+9. add a new task
+10. move the selected task up
+11. move the selected task down
+12. delete the selected task (no undo!)
+
 ## Requirements, Rewards and Choises
 ![item dialog](https://github.com/krakel/krakel.github.io/raw/master/hqm-offline/image/Required.jpg)

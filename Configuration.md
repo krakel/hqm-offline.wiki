@@ -10,4 +10,6 @@ For the version of the hqm mod pack you should select the last entry of this dro
 ## NEI integration
 ![configuration nei](https://github.com/krakel/krakel.github.io/raw/master/hqm-offline/image/NEI.jpg)
 
+If you want to see icons and use nbt informations you should follow these instructions.
+
 ![empty quest icons](https://github.com/krakel/krakel.github.io/raw/master/hqm-offline/image/QuestSet1.jpg)

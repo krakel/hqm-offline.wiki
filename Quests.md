@@ -21,7 +21,7 @@ You can only select one of the first three option! These option continually be a
 4. edit the selected quest name
 5. select big icon size
 6. move the quest to a other quest set
-7. select the repeat state of the quest (marker on icon - **_I_**nstant, inter**_V_**al, **_T_**ime)
+7. select the repeat state of the quest (marker on icon - **_i_**nstant, inter**_v_**al, **_t_**ime)
 8. select the trigger state of the quest (marker on icon - **_Q_**uest, **_T_**ask, **_A_**nti trigger)
 9. change the count of completed ancestor quest (marker on icon - the number)
 10. select the icon of the quest
